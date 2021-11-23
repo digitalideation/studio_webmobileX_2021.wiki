@@ -18,7 +18,19 @@ https://jasminedeporta.com/<br/><br/>
 
 ## Admin View
 Ein weiterer Problemkreis besteht in der Frage, wie die Präsentation administriert werden kann. Welche Ordnungen bietet man den Redaktoren?
-Wie bauen sie die Präsentation auf, welche Interaktionen bietet man an? Wie können sie von der Ebene «Narrationsstruktur verwalten» zur Ebene «Szene», zur Ebene «Item» wechseln? Welche Metaphern findet man, etc.<br/>. 
+Wie bauen sie die Präsentation auf, welche Interaktionen bietet man an? Wie können sie von der Ebene «Narrationsstruktur verwalten» zur Ebene «Szene», zur Ebene «Item» wechseln? Welche Metaphern findet man, etc.<br/> 
 
 ## Arbeitsweise
-In diesem Modul arbeitet ihr in 4 Grossgruppen, idealerweise 2 Studierende mit Fokus I, 2 Studierende mit Fokus D. In dieser Grossgruppe bildet ihr eine Gruppe, die sich der <Public View> widmet und eine, die sich der <Admin View> widmet. Beide Subgruppen sind wieder gemischt. 
+In diesem Modul arbeitet ihr in 4 Grossgruppen, idealerweise 2 Studierende mit Fokus I, 2 Studierende mit Fokus D. In dieser Grossgruppe bildet ihr eine Gruppe, die sich der <Public View> widmet und eine, die sich der <Admin View> widmet. Beide Subgruppen sind wieder gemischt.
+
+## Look and Feel
+Die Kurator*innen pflegen einen zeitgenössischen und kritischen Dialog mit den Pressebildern. So wird im Material auch die Tonalität der Berichterstattung und die Bildauswahl thematisiert. Das Archivmaterial soll also nicht 'verstaubt und langweilig' präsentiert werden.
+Es gibt kein CI/CD, auf das ihr aufbauen könnt.<br/> 
+Inspiration/Referenzen könnten sein:<br/> 
+https://museum-gestaltung.ch/de/<br/> 
+https://www.mfk.ch/<br/> 
+https://rietberg.ch/<br/> 
+https://www.cameramuseum.ch/de/<br/> 
+https://pinupmagazine.org/<br/> 
+http://hallointer.net/
+ 
