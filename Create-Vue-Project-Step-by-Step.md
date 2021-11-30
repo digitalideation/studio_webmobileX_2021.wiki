@@ -8,3 +8,8 @@ https://nodejs.org/en/download/
 `npm install -g @vue/cli`<br/>
 `cd ins directory` <br/>
 `vue create <deinprojektname>`<br/>
+
+## VSCode
+Projekt öffnen<br/>
+Terminal in VSCode öffnen<br/>
+`npm run serve` <br/>
