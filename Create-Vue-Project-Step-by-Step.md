@@ -13,3 +13,6 @@ https://nodejs.org/en/download/
 Projekt öffnen<br/>
 Terminal in VSCode öffnen<br/>
 `npm run serve` <br/>
+
+## Walkthrough Projekt
+https://youtu.be/GWRvrSqnFbM?t=483 
