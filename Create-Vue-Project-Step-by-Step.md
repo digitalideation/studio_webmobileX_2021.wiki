@@ -11,8 +11,19 @@ https://nodejs.org/en/download/
 
 ## VSCode
 Projekt öffnen<br/>
-Terminal in VSCode öffnen<br/>
-`npm run serve` <br/>
 
-## Walkthrough Projekt
+## JSON Server installieren für Zugriff auf Datenbank (simuliert, lokal)
+`
+npm install json-server -s
+`
+## GSAP (Greensock) installieren falls benoetigt
+`npm install gsap -s`
+
+## Projekt starten
+`npm run serve` 
+
+## Live Server starten
+`npx json-server --watch data/db.json` <br/>(allenfalls Pfad zum File anpassen)
+
+## Walkthrough Projekt Tutorial
 https://youtu.be/GWRvrSqnFbM?t=483 
