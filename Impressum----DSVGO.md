@@ -1,7 +1,7 @@
 ## Impressum
 In der Schweiz gibt es keine generelle Impressumspflicht für Websites. Sites die jedoch eine Dienstleistung anbieten, unterliegen der Impressumspflicht. Es empfiehlt sich jedoch immer, ein Impressum zu machen und aufzuführen, wer verantwortlich ist für die Site (Firma, Herausgeber) und mit Namen, Kontakt (Postadresse, E-Mail) aufführen. Das Impressum ist auch der Ort, wo ihr euch nennen könnt in eurer Rolle als Konzepter, Designer, Developer. Und es ist auch der Ort, an dem ihr über Copyrights (siehe nächster Absatz) informiert. Das Impressum sollte von jeder Seite her verlinkt sein, entweder im Menü oder in einem Footer am Ende der Seite. <br/>
 
-## Ringier Bildarchiv
+## Copyright Bilder, Ringier Bildarchiv
 **Das Copyright der Bilder liegt beim Ringier Bildarchiv, Staatsarchiv Aargau.** 
 <br/>
 Diesen Satz solltet ihr ins Impressum einfügen.<br/> 
